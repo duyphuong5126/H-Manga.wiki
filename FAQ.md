@@ -1,0 +1,2 @@
+> ### nhentai.ublock.my.id can't access
+The `nhentai.ublock.my.id` domain supports VPN internally, which may conflict with your VPN. Therefore, you should use the default network provider when you're using it. Or you can use the default domain, nHentai.net, when you're using a 3rd-party VPN. 
